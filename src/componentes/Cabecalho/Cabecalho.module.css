@@ -1,0 +1,17 @@
+.cabecalho{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--rosa);
+}
+
+.container{
+    background-color: var(--rosa);
+}
+
+img{
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+}

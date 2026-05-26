@@ -1,0 +1,25 @@
+.navegacao{
+    height: 112px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 3rem;
+}
+
+.navegacao img{
+    width: 130px;
+    height: auto;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+@media (max-width: 774px) {
+    .navegacao{
+        height: 72px;
+    }
+}

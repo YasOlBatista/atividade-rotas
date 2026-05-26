@@ -1,0 +1,11 @@
+.link{
+    font-size: 1.25rem;
+    line-height: 1.5rem;
+    color: rgba(0, 0, 0, 0.825);
+    text-decoration: none;
+}
+
+.linkDestacado{
+    text-decoration: underline;
+    color: var(--rosa);
+}
