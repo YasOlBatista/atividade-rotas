@@ -1,0 +1,36 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.container p{
+    width: 700px;
+    font-size: 22px;
+    color: rgba(88, 8, 45, 0.833);
+}
+
+.textoInicio h1{
+    font-size: 40px;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+    color: var(--rosa);
+    text-shadow: -6px 5px 11px #b487a2;
+}
+
+.container img{
+    margin-right: 10rem;
+    right: 0;
+    bottom: 0;
+    width: 20vw;
+    height: 18vw;
+    border-radius: 50%;
+    border: 6px solid rgba(252, 108, 187, 0.742);
+}
+
+.flex{
+    display: flex;
+    align-items: center;
+    padding: 50px;
+}

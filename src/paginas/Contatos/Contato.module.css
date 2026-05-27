@@ -1,0 +1,49 @@
+.containerForm{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    gap: 1rem;
+}
+
+.tituloForm{
+    color: var(--rosa);
+    text-shadow: -6px 5px 11px #b487a2;
+    font-size: 40px;
+}
+
+.textoForm{
+    color: var(--rosa);
+    font-family: Ubuntu;
+    font-size: 18px;
+}
+
+.inputForm{
+    width: 260px;
+    height: 45px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.705);
+}
+
+.inputForm:hover{
+    cursor: pointer;
+}
+
+.inputForm::placeholder{
+    font-style: italic;
+    padding: 10px;
+}
+
+.botaoForm{
+    width: 260px;
+    height: 50px;
+    border-radius: 13px;
+    background-color: var(--rosa);
+    color: rgba(255, 255, 255, 0.83);
+    font-weight: bold;
+}
+
+.botaoForm:hover{
+    cursor: pointer;
+}

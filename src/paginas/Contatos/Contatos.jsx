@@ -1,4 +1,5 @@
 import { useState } from "react";
+import styles from "./Contato.module.css"
 
 const Contatos = () => {
 
@@ -9,21 +10,27 @@ const Contatos = () => {
     }
 
     return (
-        <div>
-            <h1 className="tituloFormulario">Formulário</h1>
+        <div className={styles.containerForm}>
+            <h1 className={styles.tituloForm}>Formulário</h1>
 
-            <p>Nome</p>
+            <p className={styles.textoForm}>Nome</p>
             <input 
             type="text" 
-            onChange={(a)=> {setNome(a.target.value)}}/>
+            onChange={(a)=> {setNome(a.target.value)}}
+            className={styles.inputForm}
+            placeholder="Digite seu nome..."
+            />
 
-            <p>E-mail</p>
+            <p className={styles.textoForm}>E-mail</p>
             <input 
             type="email" 
-            onChange={(b)=> {setEmail(b.target.value)}}/>
+            onChange={(b)=> {setEmail(b.target.value)}}
+            className={styles.inputForm}
+            placeholder="Digite seu e-mail..."
+            />
 
             <button 
-                className="btn-mudar"
+                className={styles.botaoForm}
                 onClick={()=> mostrarDados()}
                 >Mostrar dados
             </button>

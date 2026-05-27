@@ -6,8 +6,8 @@ const Menu = () => {
 
     return (
         <header className={styles.container}>
+            <img src={logo} alt="Logo"/>
             <nav className={styles.navegacao}>
-                <img src={logo} alt="Logo"/>
                 <MenuLink to = "/">
                     Início
                 </MenuLink>
@@ -18,6 +18,7 @@ const Menu = () => {
                     Contatos
                 </MenuLink>
             </nav>
+            <i class="fa-solid fa-circle-user"></i>
         </header>
     )
 }

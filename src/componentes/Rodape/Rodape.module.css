@@ -1,0 +1,10 @@
+.rodape{
+    background-color: #c93575ac;
+    color: rgb(255, 210, 218);
+    padding: 0.7rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.05rem;
+    font-family: "Ubuntu", "sans-serif";
+}

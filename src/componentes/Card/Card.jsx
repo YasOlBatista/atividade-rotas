@@ -1,10 +1,13 @@
-import "./Card.module.css";
+import styles from  "./Card.module.css";
 
-function Card({titulo, descricao}){
+function Card({titulo, descricao, imagem}){
     return(
-        <div className="card">
-            <h2 className="titulo">{titulo}</h2>
-            <p>{descricao}</p>
+        <div>
+            <div className={styles.card} >
+                <h2 className={styles.tituloCard}>{titulo}</h2>
+                <p className={styles.descricaoCard}>{descricao}</p>
+                <img src={imagem} className={styles.imagemCard}/>
+            </div>
         </div>
     )
 }

@@ -1,8 +1,9 @@
 .link{
-    font-size: 1.25rem;
+    font-size: 1.2rem;
     line-height: 1.5rem;
     color: rgba(0, 0, 0, 0.825);
     text-decoration: none;
+    font-family: "Ubuntu", sans-serif;
 }
 
 .linkDestacado{

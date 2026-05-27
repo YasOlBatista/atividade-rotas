@@ -1,0 +1,16 @@
+.textoProjetos{
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+    color: var(--rosa);
+    text-shadow: -6px 5px 11px #b487a2;
+}
+
+.containerCards{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 160px;
+}

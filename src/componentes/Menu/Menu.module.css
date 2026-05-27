@@ -1,21 +1,29 @@
 .navegacao{
-    height: 112px;
     display: flex;
     justify-content: center;
     align-items: center;
-    column-gap: 3rem;
+    column-gap: 8rem;
+    margin-left: 22rem;
 }
 
-.navegacao img{
-    width: 130px;
+.container img{
+    width: 110px;
     height: auto;
+    margin-left: 1rem;
 }
 
 .container{
     display: flex;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
-    padding: 20px;
+    padding: 10px;
+    column-gap: 3rem;
+}
+
+i{
+    font-size: 40px;
+    color: rgba(0, 0, 0, 0.645);
+    margin-left: 25rem;
 }
 
 @media (max-width: 774px) {
